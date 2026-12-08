@@ -12,7 +12,7 @@
     "check": "npm run typecheck && npm run build"
   },
   "dependencies": {
-    "@google/genai": "3.6.1",
+    "@google/genai": "3.7.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
